@@ -27,6 +27,7 @@ Education
 
 Awards & CVEs
 ======
+* **Apple Security Acknowledgment**: FaceTime, additional recognition in [the security content of macOS Sequoia 15.4](https://support.apple.com/en-ph/122373), Apple, Mar. 2025
 * **CVE-2024-11691 (High)**: Out-of-bounds write in Apple GPU drivers via WebGL, Firefox / Thunderbird. Co-discoverer (1 of 3), Mozilla Corporation, Nov. 2024
 * **Award, AutoHack 2024** (Automotive Security Hacking Competition), 2024 CO-SHOW, COSS Council / National Research Foundation of Korea, Nov. 2024
 * **Samsung Mobile Security Bug Bounty**: DLL hijacking (uncontrolled search path element) in ActionDirector Installer, Low severity ($200), Samsung Electronics, Mar. 2022
