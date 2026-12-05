@@ -1,0 +1,12 @@
+# Order of the links in the site header.
+# Add or remove entries here to change the top menu.
+
+main:
+  - title: "Publications"
+    url: /publications/
+
+  - title: "Projects"
+    url: /portfolio/
+
+  - title: "CV"
+    url: /cv/
