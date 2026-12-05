@@ -22,7 +22,7 @@ Research Experience
 ======
 * **Graduate Researcher**, Cryptographic Engineering Laboratory (CEL), Department of Cyber Security, Korea University, Mar. 2025 – present
   * LLM-based binary vulnerability detection, AI model security, IoT security
-* **Researcher (Part-time)**, Kryptos Logic, United States, Feb. 2025 – Oct. 2025
+* **Researcher (Part-time)**, Kryptos Logic, United States, Jan. 2025 – Oct. 2025
 * **Undergraduate Researcher**, AICS LABS, Department of AI Cyber Security, Korea University, Mar. 2023 – Feb. 2025
 
 Publications
