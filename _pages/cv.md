@@ -27,9 +27,12 @@ Research Experience
 
 Publications
 ======
-  <ul>{% for post in site.publications reversed %}
+{% for category in site.publication_category %}
+**{{ category[1].title }}**
+  <ul>{% for post in site.publications reversed %}{% if post.category == category[0] %}
     {% include archive-single-cv.html %}
-  {% endfor %}</ul>
+  {% endif %}{% endfor %}</ul>
+{% endfor %}
 
 Research Projects
 ======
