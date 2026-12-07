@@ -28,7 +28,7 @@ Research Experience
 Publications
 ======
 {% for category in site.publication_category %}
-**{{ category[1].title }}**
+<p><strong>{{ category[1].title }}</strong></p>
   <ul>{% for post in site.publications reversed %}{% if post.category == category[0] %}
     {% include archive-single-cv.html %}
   {% endif %}{% endfor %}</ul>
