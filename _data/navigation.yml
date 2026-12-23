@@ -8,5 +8,8 @@ main:
   - title: "Projects"
     url: /portfolio/
 
+  - title: "Code"
+    url: https://github.com/dudghchoi
+
   - title: "CV"
     url: /cv/

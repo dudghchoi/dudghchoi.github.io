@@ -52,6 +52,13 @@ Awards & Honors
 * **Award, AutoHack 2024** (Automotive Security Hacking Competition), 2024 CO-SHOW, COSS (Convergence and Open Sharing System) Council / National Research Foundation of Korea, Nov. 2024
 * **Samsung Mobile Security Bug Bounty**: DLL hijacking (uncontrolled search path element) in ActionDirector Installer, Low severity ($200), Samsung Electronics, Mar. 2022
 
+Activities
+======
+* **Kuality** (Information Security Club, Korea University), Organizing member, Sep. 2022 – Jun. 2023
+  * Organized and ran the campus CTF (KCTF); mentored new members in weekly sessions
+* **The 26th Hacking Camp**, Participant, Feb. 2023
+* **KISA Convergence Security Training** (Smart Vehicle Fundamentals), Completed, Mar. 2024
+
 Skills
 ======
 * **Programming**: Python, C/C++
