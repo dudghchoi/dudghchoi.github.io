@@ -30,6 +30,3 @@ Award
 * AutoHack 2024 입상, 2024.11
 * Samsung Mobile Security Bug Bounty, 2022.3
 
----
-
- *I want to find vulnerabilities before attackers do.* 
