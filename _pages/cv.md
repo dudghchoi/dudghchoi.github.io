@@ -47,7 +47,6 @@ Research Projects
 * **AI-based Binary Similarity Analysis Tool**, ETRI, Dec. 2023 – Dec. 2024
 * **Virtualization-based Cyber Training Environment and Content for Autonomous Vehicles**, NSR, Apr. 2023 – Oct. 2023
 
-Details are on the [Projects](/portfolio/) page.
 
 Security Research & Awards
 ======
