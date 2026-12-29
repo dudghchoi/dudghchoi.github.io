@@ -14,7 +14,6 @@ I'm an M.S. student in the Department of Cyber Security at Korea University, wor
 Research
 
 * Auditing Backdoor Transfer in Knowledge Distillation, 2025.9~ [Code](https://github.com/dudghchoi/counterfactual_kd)
-* LLM-Assisted Vulnerability Detection in Stripped Binaries (M.S. thesis)
 
 ---
 
