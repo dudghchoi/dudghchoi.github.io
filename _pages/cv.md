@@ -34,9 +34,9 @@ Publications
   {% endif %}{% endfor %}</ul>
 {% endfor %}
 
-Manuscripts Under Review
+Submitted Manuscripts
 ======
-* "Does a high attack success rate imply backdoor transfer? Counterfactual baselines for knowledge distillation," submitted to *Mathematics* (MDPI). [Code](https://github.com/dudghchoi/counterfactual_kd) · [Data](https://doi.org/10.5281/zenodo.21772216)
+* "Does a high attack success rate imply backdoor transfer? Counterfactual baselines for knowledge distillation," submitted, 2026. [Code](https://github.com/dudghchoi/counterfactual_kd) · [Data](https://doi.org/10.5281/zenodo.21772216)
 
 Research Projects
 ======
