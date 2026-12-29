@@ -42,10 +42,10 @@ Research Projects
 ======
 * **Self-Evolving IoT Security Orchestration**, KEIT, Jan. 2026 – present
 * **Secure Knowledge Distillation against Backdoor Transfer**, CEL, Korea University, Sep. 2025 – Jan. 2026
-* **Security Verification Techniques for Smart Device Software**, NSRI, Apr. 2025 – Oct. 2025
+* **Security Verification Techniques for Smart Device Software**, NSR, Apr. 2025 – Oct. 2025
 * **Open-Source Software Verification Tool for Binary Files**, ETRI, Sep. 2024 – Nov. 2024
 * **AI-based Binary Similarity Analysis Tool**, ETRI, Dec. 2023 – Dec. 2024
-* **Virtualization-based Cyber Training Environment and Content for Autonomous Vehicles**, NSRI, Apr. 2023 – Oct. 2023
+* **Virtualization-based Cyber Training Environment and Content for Autonomous Vehicles**, NSR, Apr. 2023 – Oct. 2023
 
 Details are on the [Projects](/portfolio/) page.
 

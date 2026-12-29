@@ -27,7 +27,7 @@ Featured Research
 
 **LLM Analysis Pipeline on Local Infrastructure** · 2025.4~2025.10
 * **Problem:** Code and data in security research often cannot be sent to external cloud APIs.
-* **My Role & Approach:** In an NSRI project on N-day variant detection in iOS system apps, deployed a 70B open-source LLM on a local server with Ollama and connected it to the analysis scripts through an HTTP API; designed a two-stage structure in which a light model filters candidates and a larger model re-checks them.
+* **My Role & Approach:** In an NSR project on N-day variant detection in iOS system apps, deployed a 70B open-source LLM on a local server with Ollama and connected it to the analysis scripts through an HTTP API; designed a two-stage structure in which a light model filters candidates and a larger model re-checks them.
 * **Verification & Limitations:** Dynamic analysis on iOS is limited, so I designed a path to cross-check results on macOS apps from the same code base.
 * **Result:** Dataset of 5,757 decompiled functions; among the targets, one vulnerable flow was identified as potentially reproducible.
 
@@ -48,7 +48,7 @@ Research Experience
 * Graduate Researcher, Cryptographic Engineering Laboratory (CEL), Korea University, 2025.3~
 * Researcher (Part-time), Kryptos Logic, United States, AI/LLM-based security research, 2025.1~2025.10
 * Undergraduate Researcher, AICS LABS, Korea University, 2023.3~2025.2
-* Participating Researcher in national projects with KEIT, NSRI and ETRI, 2023~ [Projects](/portfolio/)
+* Participating Researcher in national projects with KEIT, NSR and ETRI, 2023~ [Projects](/portfolio/)
 
 ---
 
